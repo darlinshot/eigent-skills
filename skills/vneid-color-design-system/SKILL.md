@@ -36,6 +36,8 @@ Follow the intended roles on Material Design 3:
 - `error`: Error states and destructive actions.
 - `onError`: Content displayed on error-colored surfaces.
 
+Some roles are only allowed to be used for certain objects, and the info will be encased in `()`. Make sure to only use that specific color for the object listed in the `()` if it exists.
+
 ## 2. Component Styling
 When creating or modifying components:
 - Reuse existing design tokens and component styles.
